@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SLRiseHub | Empowering Minds. Transforming Futures</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --primary: #00cfff;
+  --secondary: #1e3a8a;
+  --dark: #050505;
+  --light: #ffffff;
+}
+
+* { margin:0; padding:0; box-sizing:border-box; }
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: var(--dark);
+  color: white;
+  overflow-x:hidden;
+}
+
+/* NAV */
+nav {
+  position: fixed;
+  width: 100%;
+  top: 0;
+  padding: 20px 8%;
+  display: flex;
+  justify-content: space-between;
+  backdrop-filter: blur(10px);
+  z-index:1000;
+}
+
+nav h2 { color: var(--primary); }
+
+/* SECTIONS */
+section {
+  min-height: 100vh;
+  padding: 120px 10%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* HERO */
+.hero {
+  background: linear-gradient(120deg,#00cfff,#1e3a8a);
+  text-align:center;
+}
+
+.hero h1 { font-size: 3.5rem; }
+.hero h2 { margin-top:20px; font-weight:300; }
+
+.btn {
+  margin-top:30px;
+  padding:14px 30px;
+  border-radius:30px;
+  border:none;
+  background:white;
+  color:#1e3a8a;
+  font-weight:600;
+  cursor:pointer;
+}
+
+/* GLASS */
+.glass {
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(12px);
+  border-radius:20px;
+  padding:30px;
+}
+
+/* ANIMATION */
+.fade {
+  opacity:0;
+  transform: translateY(50px);
+  transition: all 1s ease;
+}
+.show {
+  opacity:1;
+  transform: translateY(0);
+}
+
+/* SERVICES */
+.grid {
+  display:grid;
+  gap:30px;
+}
+.services {
+  grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  transition:0.4s;
+}
+
+/* FINAL */
+.final {
+  text-align:center;
+  font-size:2rem;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <h2>SLRiseHub</h2>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <h1 class="fade">🌍 About SLRiseHub</h1>
+  <h2 class="fade">Empowering Minds. Transforming Futures.</h2>
+  <h2 class="fade">⚡ We Are Building the Future Sierra Leone Deserves</h2>
+  <button class="btn fade">Join the Movement</button>
+</section>
+
+<!-- STORY -->
+<section>
+  <p class="fade">In many parts of Sierra Leone, talent is everywhere—but opportunity is not.</p>
+  <p class="fade">A young girl in a rural village has the curiosity to learn technology, but no access to a computer.</p>
+  <p class="fade">A graduate has the ambition to work globally, but lacks the digital skills to compete.</p>
+  <p class="fade">A community is full of potential, but disconnected from the digital world shaping the future.</p>
+</section>
+
+<!-- IDENTITY -->
+<section class="glass">
+  <h2 class="fade">SLRiseHub exists to change that.</h2>
+  <h2 class="fade">We are not just an organization.</h2>
+  <h2 class="fade">We are a movement to unlock human potential through technology, media, and innovation.</h2>
+</section>
+
+<!-- MISSION -->
+<section>
+  <h2 class="fade">🚀 Our Mission</h2>
+  <p class="fade">To equip individuals and communities with practical digital skills, storytelling power, and communication tools—so they can learn, earn, influence, and lead in a digital world.</p>
+
+  <h2 class="fade">🌐 Our Vision</h2>
+  <p class="fade">A Sierra Leone where every young person can access digital education, every community is connected, every story is told and heard, and every dream has the tools to become reality.</p>
+</section>
+
+<!-- SERVICES FULL -->
+<section>
+  <h2 class="fade">💡 What We Do</h2>
+
+  <div class="grid services">
+
+    <div class="glass card fade"><h3>Digital Literacy for All</h3><p>We teach the skills that matter: From basic computer use to advanced digital tools, we turn beginners into confident digital users.</p></div>
+
+    <div class="glass card fade"><h3>Youth Empowerment</h3><p>We prepare young people for the real world: Content creation, graphic design, freelancing and digital communication.</p></div>
+
+    <div class="glass card fade"><h3>Human-Interest Storytelling & Media</h3><p>We amplify voices that matter through powerful storytelling.</p></div>
+
+    <div class="glass card fade"><h3>Communication & Marketing</h3><p>We help individuals build strong identities and influence through digital platforms.</p></div>
+
+    <div class="glass card fade"><h3>African Development</h3><p>We build African solutions for African challenges.</p></div>
+
+    <div class="glass card fade"><h3>AI + Content Innovation</h3><p>We combine AI and creativity to unlock global opportunities.</p></div>
+
+    <div class="glass card fade"><h3>Reaching the Unreached</h3><p>We go where others don’t—bringing tech and opportunity.</p></div>
+
+    <div class="glass card fade"><h3>Inclusive by Design</h3><p>We ensure access for persons with disabilities.</p></div>
+
+    <div class="glass card fade"><h3>Innovation & Future Skills</h3><p>We nurture creators and problem-solvers.</p></div>
+
+  </div>
+</section>
+
+<!-- WHY -->
+<section>
+  <h2 class="fade">❤️ Why We Exist</h2>
+  <p class="fade">Because the digital divide is not just a technology problem—it is a human development problem.</p>
+</section>
+
+<!-- IMPACT -->
+<section class="glass">
+  <h2 class="fade">🔥 Our Impact Vision</h2>
+  <p class="fade">Thousands of youths empowered. Communities connected. African stories visible globally.</p>
+</section>
+
+<!-- VALUES -->
+<section>
+  <h2 class="fade">🧭 Our Core Values</h2>
+  <p class="fade">Inclusion • Empowerment • Innovation • Integrity • Impact</p>
+</section>
+
+<!-- TRANSFORMATION -->
+<section class="glass">
+  <h2 class="fade">🌱 Transformation</h2>
+  <p class="fade">Confusion → Confidence</p>
+  <p class="fade">Unemployment → Opportunity</p>
+  <p class="fade">Silence → Voice</p>
+  <p class="fade">Isolation → Global Connection</p>
+</section>
+
+<!-- CTA -->
+<section>
+  <h2 class="fade">🤝 Join Us</h2>
+  <button class="btn fade">Partner With Us</button>
+</section>
+
+<!-- CONTACT -->
+<section class="glass">
+  <h2 class="fade">📞 Contact</h2>
+  <p>Email: slrisehub@gmail.com</p>
+  <p>Phone: +232 79 095969</p>
+</section>
+
+<!-- FINAL -->
+<section class="final">
+  <h2 class="fade">The future is digital.</h2>
+  <h2 class="fade">The future is African.</h2>
+  <h2 class="fade">The future is driven by stories, ideas, and innovation.</h2>
+  <h1 class="fade">Everyone.</h1>
+</section>
+
+<script>
+const elements = document.querySelectorAll('.fade');
+
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if(entry.isIntersecting){
+      entry.target.classList.add('show');
+    }
+  });
+},{threshold:0.2});
+
+elements.forEach(el => observer.observe(el));
+</script>
+
+</body>
+</html>
